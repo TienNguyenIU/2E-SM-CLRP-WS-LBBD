@@ -1,0 +1,697 @@
+{
+  "status": "CERTIFIED_GAP",
+  "time_seconds": 68.08486879995326,
+  "UB": 122307.2075555872,
+  "LB": 122307.2075555872,
+  "gap": 0.0,
+  "facility_design": {
+    "1": {
+      "WP1": 0,
+      "WP2": 1,
+      "WP3": 0,
+      "WP4": 0,
+      "DP1": 0,
+      "DP2": 0,
+      "DP3": 0,
+      "DP4": 0,
+      "DP5": 1,
+      "DP6": 0,
+      "DP7": 0,
+      "DP8": 0
+    },
+    "2": {
+      "WP1": 0,
+      "WP2": 1,
+      "WP3": 0,
+      "WP4": 0,
+      "DP1": 0,
+      "DP2": 0,
+      "DP3": 0,
+      "DP4": 0,
+      "DP5": 1,
+      "DP6": 0,
+      "DP7": 0,
+      "DP8": 0
+    },
+    "3": {
+      "WP1": 0,
+      "WP2": 1,
+      "WP3": 0,
+      "WP4": 0,
+      "DP1": 0,
+      "DP2": 0,
+      "DP3": 0,
+      "DP4": 0,
+      "DP5": 1,
+      "DP6": 0,
+      "DP7": 0,
+      "DP8": 0
+    },
+    "4": {
+      "WP1": 0,
+      "WP2": 1,
+      "WP3": 0,
+      "WP4": 0,
+      "DP1": 0,
+      "DP2": 0,
+      "DP3": 0,
+      "DP4": 0,
+      "DP5": 1,
+      "DP6": 0,
+      "DP7": 0,
+      "DP8": 0
+    },
+    "5": {
+      "WP1": 0,
+      "WP2": 1,
+      "WP3": 0,
+      "WP4": 0,
+      "DP1": 0,
+      "DP2": 0,
+      "DP3": 0,
+      "DP4": 0,
+      "DP5": 1,
+      "DP6": 0,
+      "DP7": 0,
+      "DP8": 0
+    }
+  },
+  "routes": {
+    "1|EV_N5_STABLE": {
+      "E1": [
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        }
+      ],
+      "E2": [
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C4",
+            "C10",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C14",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C11",
+            "C2",
+            "C3",
+            "C15",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C6",
+            "C8",
+            "C9",
+            "C13",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C1",
+            "C5",
+            "C7",
+            "C12",
+            "DP5"
+          ]
+        }
+      ],
+      "objective": 15607.00151111744
+    },
+    "2|EV_N5_STABLE": {
+      "E1": [
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        }
+      ],
+      "E2": [
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C4",
+            "C10",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C14",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C11",
+            "C2",
+            "C3",
+            "C15",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C6",
+            "C8",
+            "C9",
+            "C13",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C1",
+            "C5",
+            "C7",
+            "C12",
+            "DP5"
+          ]
+        }
+      ],
+      "objective": 15614.00151111744
+    },
+    "3|EV_N5_STABLE": {
+      "E1": [
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        }
+      ],
+      "E2": [
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C4",
+            "C10",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C14",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C11",
+            "C2",
+            "C3",
+            "C15",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C6",
+            "C8",
+            "C9",
+            "C13",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C1",
+            "C5",
+            "C7",
+            "C12",
+            "DP5"
+          ]
+        }
+      ],
+      "objective": 15621.00151111744
+    },
+    "4|EV_N5_STABLE": {
+      "E1": [
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        }
+      ],
+      "E2": [
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C4",
+            "C10",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C14",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C11",
+            "C2",
+            "C3",
+            "C15",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C1",
+            "C5",
+            "C7",
+            "C12",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C6",
+            "C8",
+            "C9",
+            "C13",
+            "DP5"
+          ]
+        }
+      ],
+      "objective": 15627.001511117436
+    },
+    "5|EV_N5_STABLE": {
+      "E1": [
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        },
+        {
+          "wp": "WP2",
+          "path": [
+            "WP2",
+            "DP5",
+            "WP2"
+          ],
+          "deliveries": {
+            "DP5": 101.60788000000001
+          }
+        }
+      ],
+      "E2": [
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C4",
+            "C10",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C14",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C11",
+            "C2",
+            "C3",
+            "C15",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C6",
+            "C8",
+            "C9",
+            "C13",
+            "DP5"
+          ]
+        },
+        {
+          "dp": "DP5",
+          "path": [
+            "DP5",
+            "C1",
+            "C5",
+            "C7",
+            "C12",
+            "DP5"
+          ]
+        }
+      ],
+      "objective": 15633.00151111744
+    }
+  },
+  "audit": {
+    "valid": true,
+    "errors": [],
+    "objective": 122307.20755558719,
+    "components": {
+      "FacilityMoney": 44205.200000000004,
+      "E1money": 10651.42514046613,
+      "E2money": 21432.0,
+      "E1CO2": 144.1155713321605,
+      "E2CO2": 316.07025281905004,
+      "total_cost": 76288.62514046613,
+      "total_co2": 460.18582415121057
+    },
+    "blocks": {
+      "1|EV_N5_STABLE": {
+        "valid": true,
+        "errors": [],
+        "objective": 15607.00151111744,
+        "components": {
+          "E1money": 2130.285028093226,
+          "E2money": 4273.0,
+          "E1CO2": 28.8231142664321,
+          "E2CO2": 63.21405056381001
+        },
+        "period": 1,
+        "scenario": "EV_N5_STABLE"
+      },
+      "2|EV_N5_STABLE": {
+        "valid": true,
+        "errors": [],
+        "objective": 15614.00151111744,
+        "components": {
+          "E1money": 2130.285028093226,
+          "E2money": 4280.0,
+          "E1CO2": 28.8231142664321,
+          "E2CO2": 63.21405056381001
+        },
+        "period": 2,
+        "scenario": "EV_N5_STABLE"
+      },
+      "3|EV_N5_STABLE": {
+        "valid": true,
+        "errors": [],
+        "objective": 15621.00151111744,
+        "components": {
+          "E1money": 2130.285028093226,
+          "E2money": 4287.0,
+          "E1CO2": 28.8231142664321,
+          "E2CO2": 63.21405056381001
+        },
+        "period": 3,
+        "scenario": "EV_N5_STABLE"
+      },
+      "4|EV_N5_STABLE": {
+        "valid": true,
+        "errors": [],
+        "objective": 15627.001511117436,
+        "components": {
+          "E1money": 2130.285028093226,
+          "E2money": 4293.0,
+          "E1CO2": 28.8231142664321,
+          "E2CO2": 63.214050563810005
+        },
+        "period": 4,
+        "scenario": "EV_N5_STABLE"
+      },
+      "5|EV_N5_STABLE": {
+        "valid": true,
+        "errors": [],
+        "objective": 15633.00151111744,
+        "components": {
+          "E1money": 2130.285028093226,
+          "E2money": 4299.0,
+          "E1CO2": 28.8231142664321,
+          "E2CO2": 63.21405056381001
+        },
+        "period": 5,
+        "scenario": "EV_N5_STABLE"
+      }
+    }
+  },
+  "first_feasible_seconds": 68.0663919999497,
+  "sampled_peak_tree_rss_bytes": 116420608,
+  "counters": {
+    "LP_DUAL": 190,
+    "IP_FEASIBILITY": 0,
+    "IP_OPTIMALITY": 0,
+    "BCP_NODES": 5,
+    "E2_COLUMNS": 1641,
+    "RCC": 0,
+    "RANK1": 0,
+    "LP_RMP_SECONDS": 12.61708599992562,
+    "LP_PRICING_SECONDS": 26.171313197526615,
+    "MASTER_SECONDS": 8.071135899925139,
+    "LP_PRICING_BY_DP": {
+      "DP1": {
+        "calls": 558,
+        "seconds": 1.2802561999415047,
+        "negative_columns": 27,
+        "unresolved": 0
+      },
+      "DP2": {
+        "calls": 558,
+        "seconds": 1.1412571004475467,
+        "negative_columns": 22,
+        "unresolved": 0
+      },
+      "DP3": {
+        "calls": 558,
+        "seconds": 2.8591270996257663,
+        "negative_columns": 33,
+        "unresolved": 0
+      },
+      "DP4": {
+        "calls": 558,
+        "seconds": 2.370262600015849,
+        "negative_columns": 15,
+        "unresolved": 0
+      },
+      "DP5": {
+        "calls": 558,
+        "seconds": 1.991665599285625,
+        "negative_columns": 45,
+        "unresolved": 0
+      },
+      "DP6": {
+        "calls": 558,
+        "seconds": 1.976831499603577,
+        "negative_columns": 53,
+        "unresolved": 0
+      },
+      "DP7": {
+        "calls": 558,
+        "seconds": 2.052570100466255,
+        "negative_columns": 30,
+        "unresolved": 0
+      },
+      "DP8": {
+        "calls": 558,
+        "seconds": 4.137654899270274,
+        "negative_columns": 33,
+        "unresolved": 0
+      }
+    },
+    "LP_HEUR_PRICING_ROUNDS": 323,
+    "LP_HEUR_PRICING_SECONDS": 7.109233698691241,
+    "IP_EARLY_ACCEPTS": 0,
+    "IP_SP_CALLS": 5,
+    "IP_SP_REPEATS": 0,
+    "IP_SP_SUBSETS": 0,
+    "IP_SP_CACHE_HITS": 0,
+    "IP_SP_CACHE_SEEDS": 0,
+    "IP_SP_INCOMPLETE": 0,
+    "LP_BUDGET_INCREASES": 0,
+    "IP_BUDGET_INCREASES": 0,
+    "MASTER_BUDGET_INCREASES": 0,
+    "RETRY_ITERATIONS": 0,
+    "IP_SP_NOT_A_BUDGET": 0
+  },
+  "iterations": 39,
+  "scope": "SOURCE_ROUTE_PATTERN_MODEL_WITH_E1_PER_PATTERN_DOMINANCE_BOUND",
+  "not_claimed": "Not claimed: equality with an E1 model outside assumptions 1-5 (\"Giả thiết đã dùng\") of the proof in Capstone Coding/full_milp_benchmark/README.md, section \"Tương đương: mô hình route-pattern của LBBD và mô hình cung đội xe không giới hạn\" (for example CO2 nonlinear in load or a time limit per trip). Under those assumptions the route-pattern optimum is the optimum of the E1 unlimited-fleet arc model; numerical checks: the \"Kiểm chứng\" table of the same README.",
+  "completed_iterations": 39,
+  "checkpoint_resume_supported": false,
+  "lp_workers_used": 1,
+  "bound_certification_note": "Bounds apply only to the route-pattern model encoded by this solver."
+}

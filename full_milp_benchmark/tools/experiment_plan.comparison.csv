@@ -1,0 +1,3 @@
+run_id,algorithm,instance,wall_seconds,gap,threads,master_threads,lp_workers,native_workers,native_memory_gb
+small_bapcod,LBBD_GUROBI_BAPCOD,instance_5_4_8_15_5.json,14400,0.0005,,0,0,0,0
+small_milp,FULL_MILP_GUROBI,instance_5_4_8_15_5.json,14400,0.0005,0,,,,

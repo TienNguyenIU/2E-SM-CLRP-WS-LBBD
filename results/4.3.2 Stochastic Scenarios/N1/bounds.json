@@ -1,0 +1,11 @@
+{
+  "iteration": 39,
+  "stage": "ITERATION_COMPLETED",
+  "completed_iterations": 39,
+  "elapsed_seconds": 68.08953369996743,
+  "LB": 122307.2075555872,
+  "UB": 122307.2075555872,
+  "gap": 0.0,
+  "first_feasible_seconds": 68.0663919999497,
+  "status": "CERTIFIED_GAP"
+}

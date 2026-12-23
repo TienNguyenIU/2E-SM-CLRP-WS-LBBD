@@ -1,0 +1,12 @@
+{
+  "elapsed_seconds": 42022.461258100026,
+  "LB": 109342.53857860154,
+  "UB": 118604.41396460382,
+  "gap": 0.07809047805561763,
+  "solver_best_bound": 109342.53857860154,
+  "solver_incumbent": 118636.22546086709,
+  "nodes": 150133.0,
+  "first_feasible_seconds": 38.2521732999885,
+  "audit_rejections": 0,
+  "event": "NEW_VALIDATED_UB"
+}

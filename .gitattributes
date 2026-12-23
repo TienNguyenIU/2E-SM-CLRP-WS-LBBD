@@ -1,0 +1,10 @@
+*.py -text
+*.ps1 -text
+*.bat -text
+*.json -text
+*.csv -text
+*.cfg -text
+*.cpp -text
+*.hpp -text
+*.h -text
+*.txt -text

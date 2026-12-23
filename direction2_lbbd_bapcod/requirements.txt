@@ -1,0 +1,4 @@
+gurobipy>=12,<15
+numpy>=1.26
+
+psutil>=5.9,<9

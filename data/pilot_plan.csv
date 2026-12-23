@@ -1,0 +1,4 @@
+run_id,algorithm,instance,wall_seconds,gap,threads,master_threads,lp_workers,native_workers,native_memory_gb
+baseline_bapcod,LBBD_GUROBI_BAPCOD,instances/small+5-4-8-15-5.json,14400,0.0005,,0,0,0,0
+costonly_bapcod,LBBD_GUROBI_BAPCOD,instances/small+5-4-8-15-5+weight-0.json,14400,0.0005,,0,0,0,0
+baseline_milp,FULL_MILP_GUROBI,instances/small+5-4-8-15-5.json,14400,0.0005,0,,,,

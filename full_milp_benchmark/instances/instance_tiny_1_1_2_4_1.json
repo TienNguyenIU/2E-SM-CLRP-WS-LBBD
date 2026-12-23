@@ -1,0 +1,340 @@
+{
+  "metadata": {
+    "instance_class": "small_derived",
+    "problem": "Capstone Bi-Objective 2E-SM-CLRP with load-dependent CO2 (WS-LBBD cut test)",
+    "paper_size_label": "DERIVED_3-2/4/15-3_NOT_BEN_ORIGINAL",
+    "configuration": "LT",
+    "instance_id": "DERIVED_TINY_1_1_2_4_1",
+    "source_file": "random2ELRPdata4-5-4-12-20-1000Sample0NewLow-A",
+    "planning_periods": 1,
+    "wp_count": 1,
+    "dp_count": 2,
+    "customer_count": 4,
+    "saa_N": 1,
+    "saa_note": "Tiny subset of project derived instance for regression tests only",
+    "derivation": "DERIVED_TINY_TEST_NOT_OFFICIAL_BEN",
+    "derived_parent_sha256": "bc1a61b1b9fe55886495e22f4dde01df4ce7407f052fb90d85cd6c2209abd357",
+    "selected_scenario_ids": [
+      "SAA_8",
+      "SAA_11",
+      "SAA_14"
+    ],
+    "selection_rule": "First 3 period indices, first 2 WPs, first 4 DPs, all 15 customers, first 3 scenarios from derived 5-4/8/15-5 file; no new observations synthesized",
+    "derived_from_input_sha256": "c7adef2f87b62024354f8e1f01e5edfb7ec337114e277755970d38f83d7c3cc4"
+  },
+  "second_echelon_vehicle_parameters": {
+    "LBV": 10,
+    "Q2": 75.0,
+    "CPV2": 600.0
+  },
+  "weighted_sum": {
+    "w_C": 1.0,
+    "w_E": 100.0
+  },
+  "co2_load_dependent": {
+    "E1": {
+      "alpha": 0.72834,
+      "beta": 0.020679
+    },
+    "E2": {
+      "alpha": 0.45872,
+      "beta": 0.019276
+    },
+    "model": "CO2 = d*(alpha + beta*q)",
+    "beta_input_basis": "tonne"
+  },
+  "facilities": [
+    {
+      "facility_id": "WP1",
+      "facility_type": "WP",
+      "x": 26.5,
+      "y": 33.9,
+      "capacity": 857.0,
+      "opening_cost": [
+        21425.0
+      ],
+      "operating_cost": [
+        2571.0
+      ],
+      "closing_cost": [
+        4285.0
+      ]
+    },
+    {
+      "facility_id": "DP1",
+      "facility_type": "DP",
+      "x": 0.2,
+      "y": 0.7,
+      "capacity": 232.0,
+      "opening_cost": [
+        8700.0
+      ],
+      "operating_cost": [
+        1044.0
+      ],
+      "closing_cost": [
+        1740.0
+      ]
+    },
+    {
+      "facility_id": "DP2",
+      "facility_type": "DP",
+      "x": -2.7,
+      "y": 2.0,
+      "capacity": 253.0,
+      "opening_cost": [
+        9487.5
+      ],
+      "operating_cost": [
+        1138.5
+      ],
+      "closing_cost": [
+        1897.5
+      ]
+    }
+  ],
+  "transfers": [
+    {
+      "from_wp": "WP1",
+      "to_dp": "DP1",
+      "Q1_truck_capacity": 192.0,
+      "C1_truck_cost": [
+        940.0,
+        945.0,
+        949.0
+      ],
+      "euclidean_km": 42.355
+    },
+    {
+      "from_wp": "WP1",
+      "to_dp": "DP2",
+      "Q1_truck_capacity": 194.0,
+      "C1_truck_cost": [
+        953.0,
+        958.0,
+        962.0
+      ],
+      "euclidean_km": 43.246
+    },
+    {
+      "from_wp": "WP1",
+      "to_dp": "DP3",
+      "Q1_truck_capacity": 179.0,
+      "C1_truck_cost": [
+        896.0,
+        900.0,
+        905.0
+      ],
+      "euclidean_km": 43.497
+    },
+    {
+      "from_wp": "WP1",
+      "to_dp": "DP4",
+      "Q1_truck_capacity": 168.0,
+      "C1_truck_cost": [
+        743.0,
+        747.0,
+        750.0
+      ],
+      "euclidean_km": 15.231
+    },
+    {
+      "from_wp": "WP2",
+      "to_dp": "DP1",
+      "Q1_truck_capacity": 169.0,
+      "C1_truck_cost": [
+        840.0,
+        844.0,
+        848.0
+      ],
+      "euclidean_km": 39.417
+    },
+    {
+      "from_wp": "WP2",
+      "to_dp": "DP2",
+      "Q1_truck_capacity": 178.0,
+      "C1_truck_cost": [
+        864.0,
+        869.0,
+        873.0
+      ],
+      "euclidean_km": 36.56
+    },
+    {
+      "from_wp": "WP2",
+      "to_dp": "DP3",
+      "Q1_truck_capacity": 171.0,
+      "C1_truck_cost": [
+        825.0,
+        829.0,
+        833.0
+      ],
+      "euclidean_km": 33.784
+    },
+    {
+      "from_wp": "WP2",
+      "to_dp": "DP4",
+      "Q1_truck_capacity": 187.0,
+      "C1_truck_cost": [
+        926.0,
+        931.0,
+        935.0
+      ],
+      "euclidean_km": 41.248
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "SL1",
+      "x": -10.4,
+      "y": 13.3,
+      "mean_demand": [
+        11.2,
+        11.2,
+        14.5,
+        14.5,
+        14.5
+      ]
+    },
+    {
+      "customer_id": "SL2",
+      "x": -10.6,
+      "y": -6.0,
+      "mean_demand": [
+        24.9,
+        24.9,
+        24.9,
+        24.9,
+        24.9
+      ]
+    },
+    {
+      "customer_id": "SL3",
+      "x": -8.6,
+      "y": -11.5,
+      "mean_demand": [
+        15.6,
+        15.6,
+        15.6,
+        15.6,
+        15.6
+      ]
+    },
+    {
+      "customer_id": "SL4",
+      "x": -10.4,
+      "y": 5.4,
+      "mean_demand": [
+        8.8,
+        8.8,
+        11.5,
+        11.5,
+        11.5
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "SAA_8",
+      "probability": 1.0,
+      "source_sample_index_1_based": 8,
+      "periods": [
+        {
+          "period": 1,
+          "total_demand": 251.7,
+          "demand": {
+            "SL1": 12.4,
+            "SL2": 22.3,
+            "SL3": 11.8,
+            "SL4": 8.6
+          }
+        }
+      ]
+    }
+  ],
+  "routing_e2_by_period": [
+    {
+      "period": 1,
+      "nodes": [
+        "DP1",
+        "DP2",
+        "SL1",
+        "SL2",
+        "SL3",
+        "SL4"
+      ],
+      "matrix": [
+        [
+          0.0,
+          13.0,
+          66.0,
+          51.0,
+          61.0,
+          47.0
+        ],
+        [
+          13.0,
+          0.0,
+          55.0,
+          46.0,
+          60.0,
+          34.0
+        ],
+        [
+          66.0,
+          55.0,
+          0.0,
+          78.0,
+          100.0,
+          32.0
+        ],
+        [
+          51.0,
+          46.0,
+          78.0,
+          0.0,
+          24.0,
+          46.0
+        ],
+        [
+          61.0,
+          60.0,
+          100.0,
+          24.0,
+          0.0,
+          68.0
+        ],
+        [
+          47.0,
+          34.0,
+          32.0,
+          46.0,
+          68.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "vehicle_capacities": {
+    "Q1_uniform_kg": 150.0,
+    "Q2_kg": 75.0
+  },
+  "transport_rates": {
+    "E1_money_per_km_by_period": [
+      3.35,
+      3.35,
+      3.35
+    ],
+    "E1_fixed_dispatch_per_trip_by_period": [
+      626.0,
+      626.0,
+      626.0
+    ],
+    "E2_fixed_dispatch_per_trip_by_period": [
+      600.0,
+      600.0,
+      600.0
+    ],
+    "E1_rate_status": "CALIBRATED_FROM_BEN_C1_TRUCK_COST"
+  }
+}

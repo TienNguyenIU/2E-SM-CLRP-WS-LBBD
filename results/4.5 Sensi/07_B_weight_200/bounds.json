@@ -1,0 +1,11 @@
+{
+  "iteration": 56,
+  "stage": "MASTER_OPTIMIZE",
+  "completed_iterations": 55,
+  "elapsed_seconds": 67.68459279998206,
+  "LB": 162903.54190840136,
+  "UB": 162903.54190840136,
+  "gap": 0.0,
+  "first_feasible_seconds": 64.6293553999858,
+  "status": "CERTIFIED_GAP"
+}
